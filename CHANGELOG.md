@@ -1,5 +1,33 @@
 # Changelog
 
+## [2.35.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.34.0...v2.35.0) (2026-12-09)
+
+
+### Features
+
+* **control:** declare the automation contract and generate its reference ([#3275](https://github.com/IsmaelMartinez/teams-for-linux/issues/3275)) ([8a1fe0a](https://github.com/IsmaelMartinez/teams-for-linux/commit/8a1fe0a6709a87f9ba82dc61d69c6a69684122e6))
+* **mqtt:** make calendar export over MQTT opt-in ([#3277](https://github.com/IsmaelMartinez/teams-for-linux/issues/3277)) ([fbf9c69](https://github.com/IsmaelMartinez/teams-for-linux/commit/fbf9c698b17c720439b0172abaa9ac81d65056b3))
+* **security:** refuse IPC from untrusted pages and add a navigation lock ([#3274](https://github.com/IsmaelMartinez/teams-for-linux/issues/3274)) ([055f2e9](https://github.com/IsmaelMartinez/teams-for-linux/commit/055f2e922751ee77749b0b8c81b4d6a50ccb545a))
+
+
+### Bug Fixes
+
+* **build:** retry the snap's PipeWire package download on transient errors ([#3328](https://github.com/IsmaelMartinez/teams-for-linux/issues/3328)) ([b1a4381](https://github.com/IsmaelMartinez/teams-for-linux/commit/b1a438113475d254c8a9677b9dda2a3ab02b236f))
+* **deps:** override vulnerable tar, minimatch and websocket-driver ([#3336](https://github.com/IsmaelMartinez/teams-for-linux/issues/3336)) ([b476524](https://github.com/IsmaelMartinez/teams-for-linux/commit/b4765247d55b060cde71a78769f8b09c274bd3dd))
+* **deps:** raise docs-site serialize-javascript override to ^7.1.3 ([#3337](https://github.com/IsmaelMartinez/teams-for-linux/issues/3337)) ([0873847](https://github.com/IsmaelMartinez/teams-for-linux/commit/0873847e8c0143c834e2214bffdc7af6d429842e))
+* **mqtt:** validate commands and published values against the contract ([#3276](https://github.com/IsmaelMartinez/teams-for-linux/issues/3276)) ([91a9c32](https://github.com/IsmaelMartinez/teams-for-linux/commit/91a9c32bbeed072db4d9e2fa1fbde699ec945e64))
+* **quit:** let Teams pages unload when quitting during a call ([#3231](https://github.com/IsmaelMartinez/teams-for-linux/issues/3231)) ([a749fc6](https://github.com/IsmaelMartinez/teams-for-linux/commit/a749fc65a3fa62887f2a83fa94d86087764b4078))
+
+
+### Documentation
+
+* align the apt source file name with teamsforlinux.de ([#3177](https://github.com/IsmaelMartinez/teams-for-linux/issues/3177)) ([83cad6e](https://github.com/IsmaelMartinez/teams-for-linux/commit/83cad6e4911084a992a185e5b37d1fe5cb23f25f))
+
+
+### Maintenance
+
+* **deps-dev:** bump the minor-and-patch group with 3 updates ([#3326](https://github.com/IsmaelMartinez/teams-for-linux/issues/3326)) ([724d939](https://github.com/IsmaelMartinez/teams-for-linux/commit/724d93939d2abe93e7dcdeb45f2e248ffe5c280f))
+
 ## [2.34.0](https://github.com/IsmaelMartinez/teams-for-linux/compare/v2.33.1...v2.34.0) (2026-12-05)
 
 
